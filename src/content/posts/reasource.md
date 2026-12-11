@@ -66,10 +66,16 @@ https://itch.io/
 [GameJam 活动列表 - TapTap](https://www.taptap.cn/game-jam-list)
 
 
-## 插件手册
-## 1，Behavior Desiginer
+## 插件
+#### 1，Behavior Desiginer
 [行为树基础 - Opsive](https://opsive.com/support/documentation/behavior-designer-pro/concepts/what-is-a-behavior-tree/)
-
+#### 2，PureMVC
+[The PureMVC framework](https://puremvc.org/)
 ## AI工具
 #### 像素绘画
 https://www.pixellab.ai/
+
+
+## 其他
+#### 在线json转换器
+[在线Excel、CSV转JSON格式-BeJSON.com](https://www.bejson.com/json/col2json/)
